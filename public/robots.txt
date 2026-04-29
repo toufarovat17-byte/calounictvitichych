@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calounictvitichych.lovable.app/sitemap.xml
